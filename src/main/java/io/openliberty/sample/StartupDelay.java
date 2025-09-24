@@ -28,7 +28,7 @@ public class StartupDelay {
     public void init(@Observes @Initialized(ApplicationScoped.class) Object init) {
         try {
             System.out.println("Delaying application startup by 180 seconds...");
-            Thread.sleep(180000); // 180 seconds = 3 minutes
+            Thread.sleep(500000); // 180 seconds = 3 minutes
             System.out.println("Delay complete, continuing with startup...");
         } catch (InterruptedException e) {
             Thread.currentThread().interrupt();
